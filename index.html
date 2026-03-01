@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistema de Gestión de Parqueadero | UNIAJC</title>
+
+<link rel="stylesheet" href="css/syles.css">
+<link rel="icon" href="image/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+<nav class="navbar">
+    <img src="image/logo.png" alt="Logo" class="logo">
+
+    <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#funcionalidades">Funcionalidades</a></li>
+        <li><a href="#beneficios">Beneficios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#contenedor-del-real"> Productos </a></li>
+        <li><button id="modo">🌙</button></li>
+    </ul>
+</nav>
+</header>
+
+<!-- fija -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Sistema de Gestión de Parqueadero</h1>
+        <p>Control inteligente de ingresos y salidas vehiculares</p>
+        
+    </div>
+</section>
+
+<main>
+
+<section id="sobre" class="institucional">
+    <h2>Sobre el Proyecto</h2>
+    <p>
+        La UNIAJC es una institución comprometida con la transformación digital 
+        y la innovación tecnológica. Nuestro Sistema de Gestión de Parqueadero 
+        optimiza el control vehicular en el campus, garantizando seguridad, 
+        eficiencia y modernización de procesos.
+    </p>
+
+    <div class="mision-vision">
+        <div>
+            <h3>Misión</h3>
+            <p>Desarrollar soluciones tecnológicas que mejoren la gestión institucional.</p>
+        </div>
+        <div>
+            <h3>Visión</h3>
+            <p>Ser referente en innovación y automatización universitaria.</p>
+        </div>
+    </div>
+</section>
+
+
+<section id="funcionalidades" class="funcionalidades">
+    <h2>Funcionalidades</h2>
+    <ul>
+        <li>Registro digital de usuarios</li>
+        <li>Control automático de ingreso y salida</li>
+        <li>Gestión de sedes y zonas</li>
+        <li>Asignación automática de cupos</li>
+        <li>Historial diario de parqueo</li>
+    </ul>
+</section>
+
+<section id="beneficios" class="beneficios">
+    <h2>Beneficios</h2>
+    <div class="grid-beneficios">
+        <div class="card">
+            <h3>Optimización</h3>
+            <p>Reduce tiempos de ingreso al campus.</p>
+        </div>
+        <div class="card">
+            <h3>Seguridad</h3>
+            <p>Control total de vehículos registrados.</p>
+        </div>
+        <div class="card">
+            <h3>Digitalización</h3>
+            <p>Elimina procesos manuales en hojas de cálculo.</p>
+        </div>
+    </div>
+</section>
+
+<!-- correo -->
+<section id="contacto" class="contacto">
+    <h2>Consultar Historial</h2>
+
+    <form id="formConsulta">
+        <input type="text" id="nombreInput" placeholder="Nombre" required>
+        <input type="email" id="correoInput" placeholder="Correo" required>
+        <button type="submit">Solicitar Información</button>
+    </form>
+
+    <div id="resultadoConsulta"></div>
+
+</section>
+
+</main>
+
+<section id="cupos" class="cupos">
+  <h2>Estado del Parqueadero</h2>
+  <p>Cupos disponibles: <span id="cuposDisponibles">20</span></p>
+  <button id="ingresarVehiculo">Ingresar Vehículo</button>
+  <button id="salirVehiculo">Retirar Vehículo</button>
+  <p id="mensajeCupos"></p>
+</section>
+
+<section id="galeria" class="galeria">
+        <h2> Nuestras Instalaciones</h2>
+
+        <div class="grid-galeria">
+            <div class="galeriaa">
+                <img src="image/camisa.png" alt="camisa de futbol">
+                <h3> Nuestro Uniforme </h3>
+                <p>$3000</p>
+            </div>
+            <div class="galeriaa">
+                <img src="image/biblioteca.png" alt="Bolso del real madrid">
+                 <h3> Biblioteca</h3>
+                 
+            </div>
+            <div class="galeriaa">
+                <img src="image/entrada.png" alt="Perfume del real madrid">
+                <h3> Nuestra Entrada</h3>
+                
+            </div>
+            <div class="galeriaa">
+                <img src="image/parqueadero-carros.png" alt="Bolso personal">
+                <h3> Parqueadero </h3>
+            </div>
+
+
+        </div>
+
+      </section>
+
+      <!-- ultimo mensaje -->
+<footer>
+    <p>© 2026 Sistema de Gestión de Parqueadero - UNIAJC</p>
+</footer>
+
+<script src="js/sccript.js"></script>
+</body>
+</html>
